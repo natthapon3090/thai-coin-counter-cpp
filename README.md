@@ -1,1 +1,0 @@
-# thai-coin-counter-cpp
